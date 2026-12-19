@@ -3,7 +3,7 @@
 Data Analyst / MIS Executive based in Jaipur, Rajasthan. I turn raw data into clean reports and dashboards that help teams track performance and make decisions.
 
 - 🎓 BCA student at Sanskriti College (expected 2027)
-- 💼 6 months of experience as a Data Analyst at Graas Solution (May–Nov 2026)
+- 💼 6 months of experience as a Data Analyst at Grras Solution (May–Nov 2026)
 - 📍 Jaipur, Rajasthan · Open to full-time roles · Immediate joiner
 - 📧 ts8004161@gmail.com
 
